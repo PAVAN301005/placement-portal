@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Placement / Internship Tracker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="C:\Users\kotap\OneDrive\Desktop\lpulogo123.jpg" alt="LPU Logo">
+    <h1>Smart Placement / Internship Tracker</h1>
+</header>
+
+<div class="container">
+
+   
+    <div class="card">
+        <h2>Add Application</h2>
+        <form id="applicationForm">
+
+            <input type="text" id="company" placeholder="Company Name" required>
+
+            <input type="text" id="role" placeholder="Role / Position" required>
+
+            <select id="stage" required>
+                <option value="">Select Stage</option>
+                <option>Applied</option>
+                <option>Online Assessment (OA)</option>
+                <option>Interview</option>
+                <option>Offer</option>
+                <option>Rejected</option>
+            </select>
+
+            <select id="result" required>
+                <option value="">Select Result</option>
+                <option>Pending</option>
+                <option>Cleared</option>
+                <option>Rejected</option>
+            </select>
+
+            <input type="date" id="date" required>
+
+            <button type="submit">Add Application</button>
+
+        </form>
+    </div>
+
+    
+    <div class="card">
+        <h2>Applications List</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Company</th>
+                    <th>Role</th>
+                    <th>Stage</th>
+                    <th>Result</th>
+                    <th>Date</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="applicationList"></tbody>
+        </table>
+    </div>
+
+    <div class="card">
+        <h2>Summary</h2>
+        <div class="summary-box">
+            <div class="summary-item">
+                Total Applications<br>
+                <span id="total">0</span>
+            </div>
+
+            <div class="summary-item">
+                Interviews<br>
+                <span id="interviews">0</span>
+            </div>
+
+            <div class="summary-item">
+                Offers<br>
+                <span id="offers">0</span>
+            </div>
+
+            <div class="summary-item">
+                Rejections<br>
+                <span id="rejections">0</span>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
